@@ -1,0 +1,62 @@
+            <h2>Contacto</h2>       
+            <p>Para consultas legales, por favor contáctame a través del siguiente correo electrónico:</p>
+            <p><a href="mailto:jlopec580@gmail.com">jlopec580@gmail.com</a></p>
+        </section>
+    </main> 
+
+    <footer>
+        <p>&copy; 2024 Jesús López. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jesús López. Abogado.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Jesús López Calizaya. Asesor Laboral y Extranjería.</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">Sobre mí</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>                   
+
+<ul>
+  <li>
+    <a href="" onmouseover="img_increase()" onmouseout="img_decrease()">Character</a>
+    <img id="image" src="../project/images/portraits/img1.jpg" width="100" >
+  </li>...
+
+  .jpeg {"1 Abogado"   
+      width: 50px;
+      background-size: 50%;  
+      transition: transform 0.3s ease;
+    }
+    .img-Jesús1.jpeg:hover {
+      transform: scale(1.5);
+    }
+
+     <div>
+     .wrapper {
+        margin: auto;
+      text-align: center;
+      width: 200px;
+
+      .img-Jesús1.jpeg {
+            width: 50%;
+            max-width: 100%;
+            object-position: center
+             hover{transform: scale(1.5)} 
+       transition: all 0.3s ease;
+       transition: transform 0.3s ease;
+        } 
+
+        .img-Jesús1.jpeg:hover {transform: scale(1.5);
+        }
+  
+     </div>
